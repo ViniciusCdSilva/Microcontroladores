@@ -46,6 +46,7 @@ void loop() {
         
         // Pequeno delay para evitar múltiplas leituras
         delay(500);
+    
     }
 }
 
